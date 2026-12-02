@@ -1,6 +1,6 @@
 # Rank an audit
 
-Inspect the baseline before reading lint findings. Describe the visitor's task, where attention goes and what the next action is. Separate a broken behavior, a readability defect and a taste preference.
+Inspect the baseline first. Describe the visitor's task, where attention goes and what the next action is. Separate a broken behavior, a readability defect and a taste preference.
 
 Score each category from 0 to 4 using evidence. Zero means the category prevents the task; one needs major correction; two works with visible friction; three is clear with small corrections; four works across checked states and fits its subject. Mark N/A only with a reason.
 
