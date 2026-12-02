@@ -2,7 +2,7 @@
 
 Read local instructions, package manifests and lockfiles first. Record framework and installed version, routing model, build/dev/test commands and environment requirements. A README can be stale; confirm against imports, configuration and the rendered app.
 
-Find the styling system: Tailwind version and config, CSS imports, globals, semantic variables, inline colors, CSS modules and component-library metadata. Run `find-theme.mjs` to locate candidates, then follow the actual import graph. Inspect `components.json` and alias definitions if shadcn is present. Do not add another reset or theme provider without understanding the current one.
+Find the styling system: Tailwind version and config, CSS imports, globals, semantic variables, inline colors, CSS modules and component-library metadata. Search for global stylesheets and theme files, then follow the actual import graph. Inspect `components.json` and alias definitions if shadcn is present. Do not add another reset or theme provider without understanding the current one.
 
 Map representative routes and query parameters, navigation and deep links. Identify server/client boundaries, API calls, data loaders, cache state, local storage and mutations. Record which data can be safely mocked for capture, which needs a fixture account and which must never be written. Never include client data in a public taste repository.
 

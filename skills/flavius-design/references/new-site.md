@@ -8,6 +8,6 @@ Prepare two small genuinely different compositions in code or a sketch. Change h
 
 Choose the direction, type roles, density and one memorable idea. A service that ships code could show an annotated before/after or a reviewable change. A portfolio can use objects from its owner. Do not choose a shelf simply because Personal room has one.
 
-Build one complete representative page with real responsive structure, working actions and truthful states. Then extend to remaining pages. Keep content inventory and route names consistent. The starter is optional. Adapt the existing stack when the project already has one.
+Build one complete representative page with real responsive structure, working actions and truthful states. Then extend to remaining pages. Keep content inventory and route names consistent. Adapt the existing stack when the project already has one.
 
 Review mobile as a composition, not a squeezed desktop. Check headings, measure, long content, keyboard navigation, contrast, focus, 200% text, missing imagery and reduced motion. Verify links and any form's validation and success/failure behavior. A fake form that reports Sent without transport must be labelled a prototype, or use an ordinary contact destination.
