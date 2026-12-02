@@ -11,7 +11,7 @@ Observed in both projects:
 - Marks and imagery refer to the subject. They do not come from a generic inventory of feature icons.
 - Optional motion has reduced-motion handling. A control response and an occasional drawing do not need the same duration.
 
-Direction-specific choices stay separate. Editorial calm uses sans hierarchy, semibold titles, quiet rows, graphite actions and short state feedback. Personal room uses handwriting, material objects and paper or navy settings. Pricele's serif headlines, standing heads and broadsheet rails are recipes. They do not establish a third preset or a mandatory type pairing.
+Direction-specific choices stay separate. Monochrome uses sans hierarchy, semibold titles, quiet rows, graphite actions and short state feedback. Handcrafted uses handwriting, material objects and paper or navy settings. Pricele's serif headlines, standing heads and broadsheet rails are recipes. They do not establish a third preset or a mandatory type pairing.
 
 The shared principles are a practical interpretation of the source and existing directions. Each [principle](principles.md) labels its origin. Claims about what feels authored, what deserves emphasis or how much decoration helps are inferences, even when the implementation example is directly observed.
 

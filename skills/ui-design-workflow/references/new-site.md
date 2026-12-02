@@ -6,7 +6,7 @@ Arrange the pages and section order before choosing effects. The structure shoul
 
 Prepare two small genuinely different compositions in code or a sketch. Change hierarchy, reading order, alignment or the relationship between text and a meaningful object. A new color on the same hero is not another composition. Explain each in terms of the subject.
 
-Choose the direction, type roles, density and one memorable idea. A service that ships code could show an annotated before/after or a reviewable change. A portfolio can use objects from its owner. Do not choose a shelf simply because Personal room has one.
+Choose the direction, type roles, density and one memorable idea. A service that ships code could show an annotated before/after or a reviewable change. A portfolio can use objects from its owner. Do not choose a shelf simply because Handcrafted has one.
 
 Build one complete representative page with real responsive structure, working actions and truthful states. Then extend to remaining pages. Keep content inventory and route names consistent. Adapt the existing stack when the project already has one.
 

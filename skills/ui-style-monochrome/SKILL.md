@@ -1,9 +1,9 @@
 ---
-name: editorial-calm
-description: Apply Flavius Cojocaru's Editorial calm design taste to app interfaces on web, mobile or desktop. Use for building, restyling or reviewing screens when this taste is requested or installed as the project's design direction.
+name: ui-style-monochrome
+description: Build, restyle or review modern, minimalist black-and-white interfaces on web, mobile or desktop. Use when this style is requested or established in the project.
 ---
 
-# Editorial calm
+# Monochrome UI style
 
 Typography, whitespace and hairlines carry the design. Content sits on the page background. Use this taste within the user's requested scope; adopting it does not authorize redesigning unrelated screens or publishing work.
 
@@ -19,7 +19,7 @@ Typography, whitespace and hairlines carry the design. Content sits on the page 
 
 ## Shared practice
 
-Read the shared [principles](../flavius-design/references/principles.md), [voice](../flavius-design/references/voice.md) and [DNA](../flavius-design/references/dna.md) when applying this direction across a project. The direction's type, palette and motion choices remain specific. Use the [anti-patterns](../flavius-design/references/anti-patterns.md) to question defaults without overriding deliberate choices.
+Read the shared [principles](../ui-design-workflow/references/principles.md), [voice](../ui-design-workflow/references/voice.md) and [DNA](../ui-design-workflow/references/dna.md) when applying this direction across a project. The direction's type, palette and motion choices remain specific. Use the [anti-patterns](../ui-design-workflow/references/anti-patterns.md) to question defaults without overriding deliberate choices.
 
 ## Apply it
 

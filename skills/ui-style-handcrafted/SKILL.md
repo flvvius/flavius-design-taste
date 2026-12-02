@@ -1,9 +1,9 @@
 ---
-name: personal-room
-description: Apply Flavius Cojocaru's Personal room design taste to personal sites, portfolios, community pages and expressive app screens. Use when this taste is requested or installed as the project's direction, with handwritten typography, meaningful objects and paper or navy palettes.
+name: ui-style-handcrafted
+description: Build, restyle or review portfolios, community pages and expressive app screens with handwriting, meaningful objects and paper or navy palettes. Use when this style is requested or established in the project.
 ---
 
-# Personal room
+# Handcrafted UI style
 
 Make the page feel like someone made it for their own corner of the internet. A recognisable hand, a few objects with a reason to be there, and words the owner would actually say. Choose the setting from the subject before drawing anything.
 
@@ -22,7 +22,7 @@ Make the page feel like someone made it for their own corner of the internet. A 
 
 ## Shared practice
 
-Read the shared [principles](../flavius-design/references/principles.md), [voice](../flavius-design/references/voice.md) and [DNA](../flavius-design/references/dna.md) when applying this direction across a project. The direction's type, palette and motion choices remain specific. Use the [anti-patterns](../flavius-design/references/anti-patterns.md) to question defaults without overriding deliberate choices.
+Read the shared [principles](../ui-design-workflow/references/principles.md), [voice](../ui-design-workflow/references/voice.md) and [DNA](../ui-design-workflow/references/dna.md) when applying this direction across a project. The direction's type, palette and motion choices remain specific. Use the [anti-patterns](../ui-design-workflow/references/anti-patterns.md) to question defaults without overriding deliberate choices.
 
 ## Apply and review
 
@@ -32,4 +32,4 @@ Read [the implementation guide](references/implementation.md) when building a sc
 
 Before delivery, check that the page has a specific owner or subject, that one main gesture carries its personality, and that the objects say something about its content. Remove any prop that could move unchanged to an unrelated site. Check narrow screens, enlarged text, keyboard focus, reduced motion and missing fonts. Meaningful work and contact links must still work without animation or JavaScript.
 
-This taste is a separate choice from Editorial calm. If combining them at the user's request, decide which controls page typography, colour and layout; do not quietly inherit Editorial calm's semibold headings or 300ms motion ceiling. Preserve the requested product behaviour and scope. No framework, component library, paid API or repository tooling is required.
+This taste is a separate choice from Monochrome. If combining them at the user's request, decide which controls page typography, colour and layout; do not quietly inherit Monochrome's semibold headings or 300ms motion ceiling. Preserve the requested product behaviour and scope. No framework, component library, paid API or repository tooling is required.

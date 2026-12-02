@@ -74,7 +74,7 @@ Anti-example: Blue, violet, green and orange assigned to ordinary feature cards 
 
 ## 6. Separate essential boundaries from quiet separators
 
-Origin: Inherited from Editorial calm contrast fixes; not claimed as observed shared DNA.
+Origin: Inherited from Monochrome contrast fixes; not claimed as observed shared DNA.
 
 Reason: A pale hairline can group content while an input still needs identification.
 
@@ -102,7 +102,7 @@ Anti-example: A 160px gap between every setting or twelve tiny tiles on a person
 
 ## 8. Choose one subject-specific visual idea
 
-Origin: Inference from both projects; inherited from Personal room.
+Origin: Inference from both projects; inherited from Handcrafted.
 
 Reason: A coherent idea gives personality without multiplying effects.
 
@@ -150,7 +150,7 @@ Reason: Feedback should clarify what changed and tolerate interruption.
 
 Applies: Control feedback, overlays and optional illustration.
 
-Limits: A drawing may be longer than Editorial calm feedback. Reduced motion preserves all content.
+Limits: A drawing may be longer than Monochrome feedback. Reduced motion preserves all content.
 
 Example: Portfolio optional 600ms scribble versus Pricele 140ms press.
 

@@ -1,9 +1,9 @@
 ---
-name: flavius-design
-description: Audit or redesign an existing app in its codebase, or build a new website with Flavius's editorial or personal design taste. Use for code-delivered visual work, preserving product behavior and choosing a subject-specific direction.
+name: ui-design-workflow
+description: Audit or redesign an existing app in its codebase, or build a new website using the project’s chosen visual style. Use for code-delivered visual work, preserving product behavior and choosing a subject-specific direction.
 ---
 
-# Flavius design
+# UI design workflow
 
 Ship useful interfaces with an authored character. Choose a mode from the actual request. Keep the client's behavior, factual copy and useful identity. Personality comes from this subject, not an inventory of decorative UI furniture.
 
@@ -33,7 +33,7 @@ Read [new-site](references/new-site.md). Start with the [brief](templates/brief.
 
 ## Directions and authorization
 
-[Editorial calm](../editorial-calm/SKILL.md) suits recurring task work and restrained rows. [Personal room](../personal-room/SKILL.md) suits expressive personal subjects and meaningful objects. These are starting points; the brief decides. Pricele broadsheet choices are recipes, not a third direction. One chosen direction owns page typography, palette and composition when combining influences.
+[Rounded](../ui-style-rounded/SKILL.md) is the default when Flavius leaves the visual direction open. [Monochrome](../ui-style-monochrome/SKILL.md) suits minimalist black-and-white interfaces. [Handcrafted](../ui-style-handcrafted/SKILL.md) suits expressive personal subjects and meaningful objects. Use the brief to choose a direction. The chosen direction sets the typography, palette and composition. Treat broadsheet layouts as recipes.
 
 Respect authorization already given. Ask for missing approval immediately before work that requires it, after making the result concrete and reviewable. Do not ask again for approvals the client has already supplied.
 

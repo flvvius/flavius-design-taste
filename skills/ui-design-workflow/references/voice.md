@@ -1,6 +1,6 @@
 # Voice
 
-Specific work, interests and places beat promotional claims. This wording is inherited from Personal room. The shared rule below is an inference from the portfolio's first-person writing and Pricele's task-based explanations. A client's established voice still takes precedence.
+Specific work, interests and places beat promotional claims. This wording is inherited from Handcrafted. The shared rule below is an inference from the portfolio's first-person writing and Pricele's task-based explanations. A client's established voice still takes precedence.
 
 | Rule and reason | Use it here | Limit | Example | Anti-example |
 | --- | --- | --- | --- | --- |

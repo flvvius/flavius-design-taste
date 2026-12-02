@@ -1,9 +1,9 @@
 ---
-name: design-taste
-description: Flavius's UI taste and design workflow. Use for ANY UI work - mock-ups, prototypes, dashboards, app screens, artifacts/pages, restyles, "make it look better/professional", design reviews. Overrides generic aesthetic defaults (including artifact-design's) where they conflict.
+name: ui-style-rounded
+description: Design, restyle or review interfaces in Flavius’s default rounded style with white panels, a light gray canvas and one blue accent. Use when this style is requested or when Flavius leaves the visual direction open.
 ---
 
-# Design taste
+# Rounded UI style
 
 Rules he set by correcting me. Treat **Hard rules** as non-negotiable defaults. He notices violations from one screenshot.
 
